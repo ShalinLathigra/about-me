@@ -1,0 +1,43 @@
+@layer structure {
+	root {
+	}
+	body {
+		background-color: var(--bg);
+		color: var(--text);
+	}
+
+	table {
+		border-style: outset;
+		border-color: var(--bg-struct);
+		border-radius: 16px;
+		border-spacing: 2px;
+		border-width: 4px;
+		padding: 8px;
+	}
+	img {
+		margin: 20px auto;
+		max-width: 100%;
+		height: auto;
+		display:block;
+		box-sizing: border-box;
+	}
+	div {
+		width: 75%;
+		margin-bottom: 10px;
+		margin-top: 10px;
+		margin-left: auto;
+		margin-right: auto;
+		border-radius: 16px;
+		border-width: 8px;
+		border-style: inset;
+		border-color: var(--bg-struct);
+		padding: 8px;
+		display: flow-root;
+	}
+	section {
+		border-radius: 8px;
+		border-width: 2px;
+		border-style: dashed;
+		border-color: #0000AA;
+	}
+}

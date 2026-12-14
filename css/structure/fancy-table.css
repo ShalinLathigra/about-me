@@ -1,0 +1,35 @@
+table {
+	border-style: outset;
+	border-color: var(--bg-struct);
+	border-radius: 16px;
+	border-spacing: 2px;
+	border-width: 4px;
+	padding: 8px;
+}
+thead{
+	background-color: var(--bg-struct);
+}
+tbody{
+	background-color: var(--text-pop);
+}
+tfoot{
+	background-color: var(--text-footer);
+}
+th {
+	color: var(--text);
+	border-color: var(--text-header);
+}
+td {
+	border-color: var(--text-footer);
+}
+th, td {
+	border-style: dotted;
+	border-radius: 8px;
+	border-width: 2px;
+}
+th:hover, td:hover {
+	background-color: var(--hover);
+}
+tr:nth-child(even) {
+	background-color: var(--action);
+}

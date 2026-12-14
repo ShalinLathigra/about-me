@@ -132,8 +132,8 @@ div {
 section {
 	border-radius: 8px;
 	border-width: 2px;
-	border-style: dotted;
-	border-color: #AA0000;
+	border-style: dashed;
+	border-color: #00AA00;
 }
 
 #TestStyle {
