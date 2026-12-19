@@ -40,3 +40,76 @@ Can use iframes to open portals to things like the file browser!
 Next things I've got to figure out are integrating scripts and javascript better and
 using HTML forms more seamlessly (Also making my own re-usable forms) and swapping out
 page content/pulling up popups and all that jazz.
+
+
+# ACTUALLY USEFUL THING
+
+Okay, so I want to make a recipe/meal planner
+
+Needs to have:
+- 3 week planner/viewer
+	- ability to scroll up and down to see past and future
+- Recipe Cards + Editor
+	- Total ingredients list
+	- Nested recipes (i.e. "sofrito" -> Carrot/Celery/Onion)
+	- Variations on a theme
+		- Swapping chicken for pork tenderloin in a recipe,
+		- swapping spice mixes, etc.
+	- Staged Instructions (optional non-blocking ingredients breakdown)
+	- Support for one-off/non-official recipes (i.e. for when random food enters the
+		house that might be a once ever thing)
+		- This could just be a screenshot or a barcode or something
+- Grocery List
+	- Reads and combines ingredients lists from all recipes for week X, spits out the
+		grocery list for that week
+
+
+Core things I want to do:
+1. Treat recipes as ingredients
+	- Looking at the pork tenderloin example, the miso maple marinade on pork isn't a
+		complete meal, but it's a good start.
+
+	- Maybe it's based on "Meals" (made of "Ingredients" which can be "Recipes")
+		- meals are a set of "Recipes" or "Ingredients"
+
+	Examples would be:
+	Meal: 3M Pork Tenderloin + Carrots and Potatoes
+		Ingredients:
+			3M Marinade (Recipe)
+			Pork Tenderloin
+			Steamed Carrots (Recipe)
+			Roasted Potatoes (Recipe)
+			Gravy
+
+
+
+Just was talking to Miranda about this. Meals can be either very broad or specific.
+
+I.e. Chicken tortilla soup is specific, Tray bake is broad.
+
+Ingredients and Recipes are tagged with descriptors (i.e. Spice Mix vs Marinade vs Root Vegetable vs Raw Protein). Meals and recipes can make use of these descriptors.
+
+Chicken Tortilla Soup:
+	- Shredded Chicken
+	- One of Black Beans, White Beans*
+	- Taco Spice Mix
+	- Onion
+	- One of Pezzetoni*, Crushed Tomatoes
+
+Tray Bake:
+	- Lean Protein
+	- Spice Mix or Marinade
+	- One or more Roasted Vegetables (Default Carrot + Potato)
+	- Optionally Pan Drippings Sauce
+	- Optionally 
+
+These are all pretty nebulous so far, and serve as descriptions of and instructions to
+make food. The last component, the meal plan, is a continuous 3 week cycle which lists
+out our slightly determined selection and handles setting up the grocery list
+
+The Grocery List is going to present the food we KNOW we need for the week, as well
+ as the decisions that need to be made (or the default decisions that have been made)
+
+I.e. For this week (Tray Bake), you need (Lean Protein) and (other thing)
+	Then it's up to you to decide what those things look like
+

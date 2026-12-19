@@ -1,23 +1,59 @@
 <!doctype html>
 <html lang="en-CA">
-	<head>
-		<link rel="stylesheet" href="/css/layer.css">
-		<link rel="stylesheet" href="/css/structure/structure.css">
-		<link rel="stylesheet" href="/css/structure/fancy-table.css">
-		<link rel="stylesheet" href="/css/text/text.css">
-		<link rel="stylesheet" href="/css/theme/wizard.css">
-		<link rel="icon" type="image/svg+xml" href="/images/turtle.svg">
-		<title>About Me</title>
-	</head>
-	<body>
-		<header>
-		</header>
-		<main>
-			<nav>
+<head>
+<title>About Me</title>
+<link rel="stylesheet" href="/css/layer.css">
+<link rel="stylesheet" href="/css/structure/structure.css">
+<link rel="stylesheet" href="/css/structure/fancy-table.css">
+<link rel="stylesheet" href="/css/text/text.css">
+<link rel="stylesheet" href="/css/theme/wizard.css">
+<link rel="icon" type="image/svg+xml" href="/images/turtle.svg">
+<style>
+	.navbar {
+		display: grid;
+		grid-template-columns: 1fr 6fr;
+		grid-template-areas: "menu content"
+	}
+	.navbar ul.menu {
+		list-style-type: none;
+		margin: 0;
+		padding: 0;
+		overflow: hidden;
+		background-color: #333333;
+		min-width: 120px;
+		max-width: 200px;
+	}
+	.navbar ul.menu li {
+	}
+	.navbar ul.menu li a {
+		display: block;
+		color: white;
+		text-align: center;
+		padding: 16px;
+		text-decoration: none;
+	}
+</style>
+</head>
+<body>
+<header>
+	<h1> Welcome to Shalin's Hideout</h1>
+</header>
+<main>
+	<nav class="navbar">
+		<ul class="menu">
+			<li>
 				<a href="test.html">To Test</a>
-			</nav>
-		</main>
-		<footer>
-		</footer>
-	</body>
+			</li>
+			<li>
+				<a href="test.html">To Index</a>
+			</li>
+		</ul>
+		<div class="content">
+		<p> test p</p>
+		</div>
+	</nav>
+</main>
+<footer>
+</footer>
+</body>
 </html>
