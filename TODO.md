@@ -113,3 +113,13 @@ The Grocery List is going to present the food we KNOW we need for the week, as w
 I.e. For this week (Tray Bake), you need (Lean Protein) and (other thing)
 	Then it's up to you to decide what those things look like
 
+
+# Structure Notes
+
+- Header identifies the website + Section
+- Collapsible left nav table, will be a library style flow box
+	- Maybe make this a bell you ring
+	- Ring the bell, person drags out the menu
+	- Hover a book to see the contents
+	- Can pad out the links with random cool stuff that I find
+		- i.e. maevyn codes, code like it's 19
