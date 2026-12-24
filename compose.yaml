@@ -15,22 +15,34 @@ services:
         networks:
         - app_net
         depends_on: # Ensures that services start before nginx
-        - fileshare
-    fileshare:
+        #- fileshare
+        - reading
+    reading:
         stdin_open: true
         # Tells it what directory to be in basically.
-        build: ./fileshare 
+        build: ./reading 
         tty: true
         # Doesn't need a ports block because it's not exposed externally
-        container_name: fileshare
+        container_name: reading
+        volumes:
+            - /home/merlin/Projects/about-me/reading/data:/usr/share/data
+        networks:
+        - app_net
+    #fileshare:
+    #    stdin_open: true
+    #    # Tells it what directory to be in basically.
+    #    build: ./fileshare 
+    #    tty: true
+        # Doesn't need a ports block because it's not exposed externally
+    #    container_name: fileshare
         # Maps the fileshare content folder to the internal /usr/share/content
         # directory of the container
         # **Had to run with docker compose up --build the first time because
         # I had made Dockerfile changes that weren't picked up!!!
-        volumes:
-            - /home/merlin/Projects/about-me/fileshare/content:/usr/share/content
-        networks:
-        - app_net
+    #    volumes:
+    #        - /home/merlin/Projects/about-me/fileshare/content:/usr/share/content
+    #    networks:
+    #    - app_net
 networks:
     app_net:
         driver: bridge

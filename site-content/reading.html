@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
+<script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.11/dist/htmx.min.js" integrity="sha384-2OatzQy1H+Zd/IIrjr1TcuDGqLXeHhbooAyJY1KdQMKnr4LZ22k31GBLdYKHmVjg" crossorigin="anonymous"></script>
 <title>Reading</title>
 <link rel="icon" type="image/svg+xml" href="/images/turtle.svg">
 </head>
@@ -17,49 +18,73 @@ Books though, they've been a constant companion since I first started reading fo
 </p>
 </header>
 <main>
-<p>
-Okay, so how are these going to be structured? This is where having a proper server
-running would be really helpful.
-
-I guess that a good first thing to do is just list books I've read so I can pick at the
-list as I go.
-
-Not going to be a totally exhaustive list, but hoping to cover as much as I can.
-</p>
-<h1>Findings</h1>
-<h1>Sight-sight</h1>
-<h3>Books</h3>
-Adrian Tchaikovsky
-	Children of Time
-<h3>Web Publications</h3>
-<pre>
-Tom Siddell
-	Gunnerkrigg Court
-Pascalle Lepas
-	Wilde Life
-GuiltyThree
-	Shadow Slave
-ErraticErrata
-	Pale Lights
-Rivera's Repairs: Dungeon Repairwoman
-The Archmage is Baking Now
-Sporemageddon
-Demesne
-Memoirs of Your Local Small-time Villainess
-Island Core
-Infinite Farmer: A Plants vs Dungeon LitRPG
-Ava's Demon
-Sword Comic
-Namesake
-XKCD Comics
-</pre>
-<h1>Foresight</h1>
-<h1>Hindsight</h1>
-<h2>Recorded History</h2>
+<div>
+<h2>Current Reads</h2>
+<table>
+<caption>Active Reads!</caption>
+<thead>
+	<tr>
+		<th>Type</th>
+		<th>Author</th>
+		<th>Title</th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td><p>Audiobook</p></td>
+		<td><p>Children of Time</p></td>
+		<td><p>Adrian Tchaikovsky</p></td>
+	</tr>
+	<tr>
+		<td><p>Web Comic</p></td>
+		<td><a href="https://www.gunnerkrigg.com/"><p>Gunnerkrigg Court</p></a></td>
+		<td><p>Tom Siddell</p></td>
+	</tr>
+	<tr>
+		<td><p>Web Comic</p></td>
+		<td><a href="https://www.wildelifecomic.com/"><p>Wilde Life</p></a></td>
+		<td><p>Pascalle Lepas</p></td>
+	</tr>
+	<tr>
+		<td><p>Web Comic</p></td>
+		<td><a href="https://www.avasdemon.com/"><p>Ava's Demon</p></a></td>
+		<td><p>Michelle Fus</p></td>
+	</tr>
+	<tr>
+		<td><p>Web Comic</p></td>
+		<td><a href="https://www.namesakecomic.com/"><p>Namesake</p></a></td>
+		<td><p>Megan L-H + Isabelle M</p></td>
+	</tr>
+	<tr>
+		<td><p>Web Comic</p></td>
+		<td><a href="https://xkcd.com/"><p>XKCD</p></a></td>
+		<td><p>Randall Munroe</p></td>
+	</tr>
+	<tr>
+		<td><p>Web Novel</p></td>
+		<td><a href="https://palelights.com/"><p>Pale Lights</p></a></td>
+		<td><p>ErraticErrata</p></td>
+	</tr>
+	<tr>
+		<td><p>Web Novel</p></td>
+		<td><p>Shadow Slave</p></td>
+		<td><p>GuiltyThree</p></td>
+	</tr>
+	<tr>
+		<td><p>Web Comic</p></td>
+		<td><a href="https://swordscomic.com/"><p>Swords Comic</p></a></td>
+		<td><p>Matthew J Wills</p></td>
+	</tr>
+</tbody>
+</table>
+</div>
+<div>
+<h2>Hindsight</h2>
+<h3>Recorded History</h3>
 <p>Yay! Something that I have actually recorded my thoughts on!</p>
-<h2>Oral History</h2>
+<h3>Oral History</h3>
 <p>This category is for everything that I remember well enough that I could definitely mention a bit about. Hopefully these will be moved from Oral history to Recorded history. We'll see.</p>
-<h3>Books</h3>
+<h4>Books</h4>
 <pre>
 Michael Lewis
 	Flash Boys: A Wall Street Revolt
@@ -226,17 +251,23 @@ Neil Gaiman
 	Good Omens: The Nice and Accurate Prophecies of Agnes Nutter, Witch
 	The Graveyard Book
 </pre>
-<h3>Web Publications</h3>
+<h4>Web Publications</h4>
 <pre>
 ErraticErrata
 	A Practical Guide to Evil
 Arcs
 	Ar'Kendrithyst
+Rivera's Repairs: Dungeon Repairwoman
+The Archmage is Baking Now
+Sporemageddon
+Demesne
+Memoirs of Your Local Small-time Villainess
 Delve
 Island Core
 The Mine Lord: A Dwarven Survival Base-Builder
+Infinite Farmer: A Plants vs Dungeon LitRPG
 </pre>
-<h2>Dark Ages</h2>
+<h3>Dark Ages</h3>
 <p>
 This includes everything that I recall reading before University, but that I can't really remember very well.<br>
 I had a lot more time for reading back then, but because so much time has passed and I have only limited access to my childhood bookshelf, I'm probably not getting much more in depth than this list here.<br>
@@ -298,6 +329,13 @@ Scott Westerfeld
 	Specials
 Brave New World
 </pre>
+</div>
+<div>
+<h2>Foresight</h2>
+</div>
+<div>
+<!--button class='btn primary' hx-get="/reviews/review-name.html" hx-swap="outerHTML">Test</button-->
+</div>
 </main>
 <footer>
 </footer>

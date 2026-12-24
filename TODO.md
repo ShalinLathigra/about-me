@@ -1,3 +1,4 @@
+https://hypermedia.systems/book/contents/
 # What's next?
 
 Okay, so the immediate next thing I want to do is get the frontpage looking not garbage
@@ -123,3 +124,33 @@ I.e. For this week (Tray Bake), you need (Lean Protein) and (other thing)
 	- Hover a book to see the contents
 	- Can pad out the links with random cool stuff that I find
 		- i.e. maevyn codes, code like it's 19
+
+# Okay, so I think this has come to a crossroads
+
+My two options:
+
+1. Stick with static HTML
+2. Add in a backend server
+
+
+If I stick with a static HTML website, the main benefit is that it's pretty quick and easy to just go and generate the content that I want to generate
+
+The main downside is that I can't go and add the rest of the content that I want to add very easily at all.
+
+Having said that, I think the only things that really matter for this are the features that I am going to be using. Maybe it makes sense to, for now, just leave this temporary reading list up and have a later phase cover prompting me to actually
+
+
+
+ODKAAAAAY, got it
+
+so we use HTML and HTMX to write the actual content for the webpage, raw dogging the HTML is fine. It's the reviews/other things that will involve sending requests to the server
+
+For now I'll set up a test go server which just returns a tiny html stub at /test, that'll be responsible for proving that I have text templating working, and proving that I can do the HTMX thing with the go backend
+
+
+This also means that all that structurizr work is kinda overcomplicated. But I won't
+worry about fixing that just yet. Long term I may well proceed with it. I just want
+to get most of this ready and good first.
+
+
+For now, the next step is to do the first go templating test
