@@ -7,7 +7,7 @@
 </head>
 <body>
 <header>
-<nav><p><a href="index.html">Shalin Is</a></p></nav>
+<nav><p><a href="/">Shalin Is</a></p></nav>
 <h1>Reading</h1>
 <p>
 I absolutely freaking love reading. Always have.<br>
@@ -18,6 +18,9 @@ Books though, they've been a constant companion since I first started reading fo
 </p>
 </header>
 <main>
+<div>
+<button class='btn primary' hx-get="/api/reading/review-name.html" hx-swap="outerHTML">Test</button>
+</div>
 <div>
 <h2>Current Reads</h2>
 <table>
@@ -332,9 +335,6 @@ Brave New World
 </div>
 <div>
 <h2>Foresight</h2>
-</div>
-<div>
-<!--button class='btn primary' hx-get="/reviews/review-name.html" hx-swap="outerHTML">Test</button-->
 </div>
 </main>
 <footer>
