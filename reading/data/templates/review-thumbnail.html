@@ -15,9 +15,9 @@ Else, we'll set it up as a Table. Need to display:
 <-->
 {{ if .Reviews }}
 {{ range $rIndex, $row := .Reviews }}
-<div><p>({{ $row.Type }}) {{ $row.Name }} [{{ $row.Rating }}/10]</p></div>
-<button hx-get="/api/reading/v1/thumbnails/?page= { add $.Page 1 }}" hx-swap="outerHTML">Load more reviews</div>
+<div><p>{{ $row.Name }} - {{ $row.Author }} [{{ $row.Rating }}/10]</p></div>
 {{ end }}
+<button hx-get="/api/reading/v1/thumbnails/?page={{ add $.Page 1 }}" hx-swap="outerHTML">Load more reviews</button>
 {{ else }}
 <div><p>Sadge, no more reviews have been written T_T</p></div>
 {{ end }}
