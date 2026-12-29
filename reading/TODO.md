@@ -72,3 +72,45 @@ New Review Form
 - Submit button
 - Clear button
 	- Clear clears all content, don't worry too much about it
+
+
+# Review HTTP Requests handling
+
+
+- /reading/ will return the static HTML
+	- /reading/reviews/ links to a specific review's HTML Code
+		- Reviews are actually little snippets of html, not a complete page
+		- This means that for them to be actually used, they need to be requested through the API
+- /api/reading/ will capture any NON handled message, return an error message saying "This is Unsupported" to make it really easy to capture.
+	- /api/reading/v1/reviews?title=book-name 
+		- `title` is a string identifying the specific book title
+			- This takes the review template and applies data from DB + the static HTM
+	- /api/reading/v1/reviews/?page=###
+		- Trailing / means we're retrieving one or more values
+		- / with no specified page is equivalent to /reviews/?page=0
+		- Retrieved several records formatted for scrolling through
+	- /api/reading/v1/reviews/latest
+		- Fetches the most recently added review page
+	- /api/reading/v1/thumbnails/?page=###
+
+
+So, basically, from the main reading page, we're going to call out for the first
+	page of thumbnails. These get loaded in to an HTML patch that is able to hold them
+		- If there are more records that can be loaded
+			(i.e. if we asked for page 1 and all entries fit on page 1)
+			then no additional loading is possible
+			- Otherwise we'll attach a bit at the bottom that you can click to load
+				more entries
+			- Both of these requests go through /api/reading/v1/thumbnails/?page=###
+
+Now then, from here, two other options exist. You can click a specific thumbnail to
+	load up that particular review in the reviews template
+	- This will link to the /api/reading/v1/reviews?title=book-name route which
+		does what I said earlier
+
+Other option is to click the "view all" button for reviews which brings you to a
+	single screen which just scrolls through all of the reviews that I've posted
+	- This will use the /reviews/?page=### route
+
+First thing to implement is the thumbnail because it should be pretty contained and I
+	already have the HTML for the reading page started.

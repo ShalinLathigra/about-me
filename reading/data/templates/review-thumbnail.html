@@ -14,13 +14,10 @@ Else, we'll set it up as a Table. Need to display:
 	- Rating
 <-->
 {{ if .Reviews }}
-<div>
-<ul>
 {{ range $rIndex, $row := .Reviews }}
-	<li><p>TEST! $rIndex: ($row.Type) $row.Name [$row.Rating]</p></li>
+<div><p>({{ $row.Type }}) {{ $row.Name }} [{{ $row.Rating }}/10]</p></div>
+<button hx-get="/api/reading/v1/thumbnails/?page= { add $.Page 1 }}" hx-swap="outerHTML">Load more reviews</div>
 {{ end }}
-</ul>
-</div>
 {{ else }}
-<div><p>Sadge, no reviews have been written T_T</p></div>
+<div><p>Sadge, no more reviews have been written T_T</p></div>
 {{ end }}
