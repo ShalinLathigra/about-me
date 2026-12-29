@@ -1,0 +1,26 @@
+<!-->
+Okay, so basically, the review-short page will be a go text template which is set up
+to fill in all of the reviews with a stub, or to say "Sorry, no reviews"
+
+Go text templating .Test will be used for this.
+
+If .Count <= 0, then use "Sorry No Reviews"
+
+Else, we'll set it up as a Table. Need to display:
+
+- Elements:
+	- Type
+	- Name
+	- Rating
+<-->
+{{ if .Reviews }}
+<div>
+<ul>
+{{ range $rIndex, $row := .Reviews }}
+	<li><p>TEST! $rIndex: ($row.Type) $row.Name [$row.Rating]</p></li>
+{{ end }}
+</ul>
+</div>
+{{ else }}
+<div><p>Sadge, no reviews have been written T_T</p></div>
+{{ end }}

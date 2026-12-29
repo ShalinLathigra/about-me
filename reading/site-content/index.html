@@ -19,9 +19,6 @@ Books though, they've been a constant companion since I first started reading fo
 </header>
 <main>
 <div>
-<button class='btn primary' hx-get="/api/reading/review-name.html" hx-swap="outerHTML">Test</button>
-</div>
-<div>
 <h2>Current Reads</h2>
 <table>
 <caption>Active Reads!</caption>
@@ -85,6 +82,9 @@ Books though, they've been a constant companion since I first started reading fo
 <h2>Hindsight</h2>
 <h3>Recorded History</h3>
 <p>Yay! Something that I have actually recorded my thoughts on!</p>
+<div hx-trigger="load" hx-get="/api/reading/reviews?count=4" hx-swap="innerHTML">
+	Loading Recent Reviews
+</div>
 <h3>Oral History</h3>
 <p>This category is for everything that I remember well enough that I could definitely mention a bit about. Hopefully these will be moved from Oral history to Recorded history. We'll see.</p>
 <h4>Books</h4>
